@@ -11,22 +11,17 @@
         <class>sn.iage.isi.entities.Book</class>
 
         <properties>
-            <!-- ===================== CONNEXION PostgreSQL ===================== -->
-            <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+            <!-- ===================== CONNEXION MySQL ===================== -->
+            <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
             <property name="jakarta.persistence.jdbc.url"
-                      value="jdbc:postgresql://localhost:5432/book_db"/>
-            <property name="jakarta.persistence.jdbc.user"     value="postgres"/>
-            <property name="jakarta.persistence.jdbc.password" value="passer"/>
+                      value="jdbc:mysql://localhost:3306/book_db?useSSL=false&amp;serverTimezone=UTC&amp;createDatabaseIfNotExist=true"/>
+            <property name="jakarta.persistence.jdbc.user"     value="root"/>
+            <property name="jakarta.persistence.jdbc.password" value=""/>
 
             <!-- ===================== HIBERNATE ===================== -->
             <property name="hibernate.dialect"
-                      value="org.hibernate.dialect.PostgreSQLDialect"/>
+                      value="org.hibernate.dialect.MySQLDialect"/>
 
-            <!-- create       : recrée le schéma à chaque démarrage   -->
-            <!-- create-drop  : crée puis supprime à la fermeture      -->
-            <!-- update       : met à jour le schéma sans perdre data  -->
-            <!-- validate     : vérifie sans modifier                  -->
-            <!-- none         : ne touche pas au schéma                -->
             <property name="hibernate.hbm2ddl.auto" value="update"/>
 
             <!-- Afficher les requêtes SQL dans la console -->

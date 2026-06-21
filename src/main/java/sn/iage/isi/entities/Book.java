@@ -28,7 +28,7 @@ public class Book extends BaseEntity{
     @Column(nullable = false, name = "count_pages")
     private int countPages;
 
-    @ManyToOne
+    @ManyToOne //plisieur objets peuvent etre lies a un objets
     @JoinColumn(name = "category_id")
-    private Category category;
+    private Category category; //chak livre appartient a  une categorie
 }
